@@ -1,0 +1,6 @@
+private-run/
+qb-hy41/
+tokenizers/
+__pycache__/
+*.log
+.env
