@@ -1,6 +1,6 @@
 # Temperature 0.9 sensitivity study · QualityBench v0.4.0
 
-24–25 December 2026 · Paid evaluation context. Tencent provided evaluation access. These are measurements of two named API routes. No weight revision was returned, so these results cannot establish which public checkpoints were served or whether an alias changed.
+24–25 December 2026 · These are measurements of two named API routes. No weight revision was returned, so these results cannot establish which public checkpoints were served or whether an alias changed.
 
 **Baseline** `hy4-flash` · **Candidate** `hy4-flash-dev-1215` · **Partial coverage, 3,994 of 3,997 pairs.** Seven suites completed. Three baseline LiveCodeBench prompts repeatedly failed. The candidate returned all 3,997 answers. Every between-route paired interval at 0.9 includes zero. Intervals and p values are unadjusted for multiple comparisons.
 
