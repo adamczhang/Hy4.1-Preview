@@ -1,6 +1,6 @@
 # QualityBench v0.4.0 · Tencent evaluation API
 
-24 December 2026 · Paid evaluation context. Tencent provided evaluation access. These are measurements of two named API routes. No weight revision was returned, so these results cannot establish which public checkpoints were served or whether an alias changed.
+24 December 2026 · These are measurements of two named API routes. No weight revision was returned, so these results cannot establish which public checkpoints were served or whether an alias changed.
 
 **Baseline** `hy4-flash` · **Candidate** `hy4-flash-dev-1215` · 3,997 matched items per route. The candidate answered faster and used more output tokens. IFEval was the only task whose paired 95% interval excluded zero. It also failed QualityBench’s default T5 rule. The intervals and p values are per task, without correction for multiple comparisons.
 
